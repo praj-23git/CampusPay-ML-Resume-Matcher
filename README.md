@@ -113,7 +113,6 @@ The selected model achieved **98% accuracy on the 200-record held-out test set**
 
 Additional evaluation details, including precision, recall, F1-score and the confusion matrix, are available in the reports folder.
 
-This result reflects performance on the prepared dataset and does not guarantee the same performance on real-world CampusPay data.
 
 ## 8. Dataset and Assumptions
 
