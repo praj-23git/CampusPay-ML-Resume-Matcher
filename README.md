@@ -1,8 +1,8 @@
-# AI Resume Matching System
+# ML Resume Matching System
 
 ## 1. Project Overview
 
-This project is an AI-based resume matching system that evaluates how well a candidate's resume matches a given job description.
+This project is an ML-based resume matching system that evaluates how well a candidate's resume matches a given job description.
 
 It analyzes skills, professional experience, qualifications and textual relevance to generate a matching score and suitability prediction.
 
