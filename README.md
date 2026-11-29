@@ -131,7 +131,6 @@ The model uses skill match, experience match, qualification match and TF-IDF tex
 - The model has limited contextual understanding of candidate experience and job requirements.
 - The reported evaluation results may differ on unseen real-world data.
 
-The system should be used as a screening-support tool. Final recruitment decisions should always involve human review.
 
 ## 10. AI Tool Usage
 
