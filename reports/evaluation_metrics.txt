@@ -1,0 +1,21 @@
+MODEL EVALUATION RESULTS
+------------------------
+Total candidates: 1000
+Accuracy: 89.80%
+
+CONFUSION MATRIX
+                    Unsuitable  Partially Suitable  Suitable
+Unsuitable                 321                  65         1
+Partially Suitable           3                 373        17
+Suitable                     0                  16       204
+
+CLASSIFICATION REPORT
+                    precision    recall  f1-score   support
+
+        Unsuitable       0.99      0.83      0.90       387
+Partially Suitable       0.82      0.95      0.88       393
+          Suitable       0.92      0.93      0.92       220
+
+          accuracy                           0.90      1000
+         macro avg       0.91      0.90      0.90      1000
+      weighted avg       0.91      0.90      0.90      1000

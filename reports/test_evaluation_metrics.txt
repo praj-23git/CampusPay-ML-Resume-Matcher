@@ -1,0 +1,21 @@
+INDEPENDENT TEST SET EVALUATION
+--------------------------------
+Total candidates: 200
+Accuracy: 98.00%
+
+CONFUSION MATRIX
+                    Unsuitable  Partially Suitable  Suitable
+Unsuitable                  74                   3         0
+Partially Suitable           0                  78         1
+Suitable                     0                   0        44
+
+CLASSIFICATION REPORT
+                    precision    recall  f1-score   support
+
+        Unsuitable       1.00      0.96      0.98        77
+Partially Suitable       0.96      0.99      0.97        79
+          Suitable       0.98      1.00      0.99        44
+
+          accuracy                           0.98       200
+         macro avg       0.98      0.98      0.98       200
+      weighted avg       0.98      0.98      0.98       200
