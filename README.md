@@ -135,3 +135,25 @@ The model uses skill match, experience match, qualification match and TF-IDF tex
 AI tools were used as learning and development assistants to understand concepts, troubleshoot errors, review implementation approaches and improve documentation.
 
 The implementation and testing were carried out as part of the project development process.
+
+
+## 11. Screenshots
+
+<img width="913" height="497" alt="image" src="https://github.com/user-attachments/assets/eaa5ec77-16d7-4832-95f9-be57456fe814" />
+
+
+<img width="638" height="385" alt="image" src="https://github.com/user-attachments/assets/d5ea7fc5-e6fd-4f8a-ab8d-aad5837cdf39" />
+
+
+
+<img width="620" height="170" alt="image" src="https://github.com/user-attachments/assets/40f97c4a-1bee-49e1-8726-2c5e8a587452" />
+
+
+<img width="622" height="268" alt="image" src="https://github.com/user-attachments/assets/9f5b7b48-d09e-4fc3-bf00-d2f2eb240747" />
+
+
+<img width="635" height="372" alt="image" src="https://github.com/user-attachments/assets/13fb6589-d8e4-4689-a290-1b3c04b5f8ee" />
+
+<img width="596" height="135" alt="image" src="https://github.com/user-attachments/assets/1e9c1f55-2e3a-4dc1-801a-a2a43ba4a348" />
+
+
