@@ -80,7 +80,6 @@ streamlit run app.py
 
 The application will open in your browser.
 
-Users can upload a text-based PDF resume or enter resume text manually. They can then enter the job description to receive a matching analysis.
 
 ## 6. System Output
 
