@@ -139,6 +139,8 @@ The implementation and testing were carried out as part of the project developme
 
 ## 11. Screenshots
 
+
+### User interface
 <img width="913" height="497" alt="image" src="https://github.com/user-attachments/assets/eaa5ec77-16d7-4832-95f9-be57456fe814" />
 
 
